@@ -1,2 +1,2 @@
-# Hero-Cloud-V1w
-Hero Cloud V1w
+# Hero-Cloud-V1
+Hero Cloud V1
